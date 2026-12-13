@@ -1,0 +1,29 @@
+{
+  "system_id": "demo-enterprise",
+  "maturity": {
+    "ids": {
+      "multi_thread": 3,
+      "rule_optimization": 2,
+      "packet_buffer": 3,
+      "resource_limits": 2,
+      "signature_updates": 3,
+      "deployment_mode": 2
+    },
+    "siem": {
+      "log_collection": 3,
+      "normalization": 2,
+      "correlation_rules": 2,
+      "alert_prioritization": 3,
+      "log_retention": 2,
+      "data_sources": 3
+    },
+    "soar": {
+      "playbooks_defined": 2,
+      "connectors_active": 3,
+      "automation_enabled": 1,
+      "ticketing": 3,
+      "incident_closure": 2,
+      "feedback_to_ids": 1
+    }
+  }
+}

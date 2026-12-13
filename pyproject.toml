@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mzi-security-assessment"
+version = "1.0.0"
+description = "Оценка зрелости IDS/IPS, SIEM и SOAR методом анализа иерархий"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+assess-security = "mzi_security.assess_security:main"
+assess-security-experiment = "mzi_security.experiment:main"
+
+[tool.setuptools]
+packages = ["mzi_security"]
+package-dir = {mzi_security = "."}
+include-package-data = false
+
+[tool.setuptools.package-data]
+mzi_security = [
+    "model.json",
+    "examples/initial.json",
+    "examples/partial.json",
+    "examples/advanced.json",
+    "examples/unbalanced.json",
+]

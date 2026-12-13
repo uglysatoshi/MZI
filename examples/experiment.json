@@ -1,0 +1,112 @@
+{
+  "seed": 4215,
+  "trials_per_scenario": 5000,
+  "model_id": "2ea94d37663fc5fd0326de52abf1b639f21c0f8b7c5328491aa665f54f981529",
+  "weight_factor_interval": [
+    0.8,
+    1.2
+  ],
+  "maturity_shift_probabilities": {
+    "-1": 0.15,
+    "0": 0.7,
+    "1": 0.15
+  },
+  "scenarios": {
+    "initial": {
+      "nominal": {
+        "legacy": 0.0,
+        "linear_with_legacy_weights": 34.72222222222222,
+        "ahp": 37.8368244159659
+      },
+      "std_dev": {
+        "weights_only": {
+          "legacy": 0.0,
+          "linear_with_legacy_weights": 0.4471541309216654,
+          "ahp": 0.41913525438261284
+        },
+        "levels_only": {
+          "legacy": 6.351589647433366,
+          "linear_with_legacy_weights": 3.4461418196815443,
+          "ahp": 3.905706775624791
+        },
+        "both": {
+          "legacy": 6.3795947442725485,
+          "linear_with_legacy_weights": 3.5003197166956497,
+          "ahp": 3.9466268123853157
+        }
+      }
+    },
+    "partial": {
+      "nominal": {
+        "legacy": 47.22222222222222,
+        "linear_with_legacy_weights": 61.111111111111114,
+        "ahp": 63.44345746348717
+      },
+      "std_dev": {
+        "weights_only": {
+          "legacy": 1.4603133923869431,
+          "linear_with_legacy_weights": 0.4461952920519968,
+          "ahp": 0.4108343931509563
+        },
+        "levels_only": {
+          "legacy": 8.493333896592807,
+          "linear_with_legacy_weights": 3.4163232635691405,
+          "ahp": 3.8059012991878096
+        },
+        "both": {
+          "legacy": 8.600588531569853,
+          "linear_with_legacy_weights": 3.467837497368346,
+          "ahp": 3.8538284593780436
+        }
+      }
+    },
+    "advanced": {
+      "nominal": {
+        "legacy": 100.0,
+        "linear_with_legacy_weights": 92.36111111111111,
+        "ahp": 93.9066868108688
+      },
+      "std_dev": {
+        "weights_only": {
+          "legacy": 0.0,
+          "linear_with_legacy_weights": 0.3132116815799027,
+          "ahp": 0.29746879605297
+        },
+        "levels_only": {
+          "legacy": 4.7360776799080755,
+          "linear_with_legacy_weights": 2.6017846105552676,
+          "ahp": 2.811966737375942
+        },
+        "both": {
+          "legacy": 4.766533039285693,
+          "linear_with_legacy_weights": 2.627486058452547,
+          "ahp": 2.8381314536939017
+        }
+      }
+    },
+    "unbalanced": {
+      "nominal": {
+        "legacy": 72.22222222222223,
+        "linear_with_legacy_weights": 76.38888888888889,
+        "ahp": 76.71916819804706
+      },
+      "std_dev": {
+        "weights_only": {
+          "legacy": 1.2856447722325286,
+          "linear_with_legacy_weights": 1.19713883383323,
+          "ahp": 1.3219944777177655
+        },
+        "levels_only": {
+          "legacy": 1.9549948691164352,
+          "linear_with_legacy_weights": 2.3173000358215408,
+          "ahp": 2.795494159341141
+        },
+        "both": {
+          "legacy": 2.3253227988903027,
+          "linear_with_legacy_weights": 2.6058835561382367,
+          "ahp": 3.079841457616266
+        }
+      }
+    }
+  }
+}

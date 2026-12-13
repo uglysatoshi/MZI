@@ -1,0 +1,70 @@
+{
+  "domains": {
+    "order": [
+      "ids",
+      "siem",
+      "soar"
+    ],
+    "matrix": [
+      [1, 0.5, 2],
+      [2.0, 1, 3],
+      [0.5, 0.3333333333333333, 1]
+    ]
+  },
+  "criteria": {
+    "ids": {
+      "order": [
+        "multi_thread",
+        "rule_optimization",
+        "packet_buffer",
+        "resource_limits",
+        "signature_updates",
+        "deployment_mode"
+      ],
+      "matrix": [
+        [1, 2, 2, 3, 1, 2],
+        [0.5, 1, 1, 2, 0.5, 1],
+        [0.5, 1, 1, 2, 0.5, 1],
+        [0.3333333333333333, 0.5, 0.5, 1, 0.3333333333333333, 0.5],
+        [1, 2.0, 2.0, 3.0, 1, 2],
+        [0.5, 1, 1, 2.0, 0.5, 1]
+      ]
+    },
+    "siem": {
+      "order": [
+        "log_collection",
+        "normalization",
+        "correlation_rules",
+        "alert_prioritization",
+        "log_retention",
+        "data_sources"
+      ],
+      "matrix": [
+        [1, 2, 1, 2, 3, 1],
+        [0.5, 1, 0.5, 1, 2, 0.5],
+        [1, 2.0, 1, 2, 3, 1],
+        [0.5, 1, 0.5, 1, 2, 0.5],
+        [0.3333333333333333, 0.5, 0.3333333333333333, 0.5, 1, 0.3333333333333333],
+        [1, 2.0, 1, 2.0, 3.0, 1]
+      ]
+    },
+    "soar": {
+      "order": [
+        "playbooks_defined",
+        "connectors_active",
+        "automation_enabled",
+        "ticketing",
+        "incident_closure",
+        "feedback_to_ids"
+      ],
+      "matrix": [
+        [1, 1, 2, 2, 3, 3],
+        [1, 1, 2, 2, 3, 3],
+        [0.5, 0.5, 1, 1, 2, 2],
+        [0.5, 0.5, 1, 1, 2, 2],
+        [0.3333333333333333, 0.3333333333333333, 0.5, 0.5, 1, 1],
+        [0.3333333333333333, 0.3333333333333333, 0.5, 0.5, 1, 1]
+      ]
+    }
+  }
+}
